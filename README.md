@@ -85,6 +85,34 @@ import { Forbidden403 } from "@rohansm14/react-pages";
 />
 ```
 
+### `<ServiceUnavailable503 />`
+
+A plug-and-play 503 page with sensible defaults. Every aspect is customizable via props.
+
+#### Basic Usage
+
+```jsx
+import { ServiceUnavailable503 } from "@rohansm14/react-pages";
+
+<ServiceUnavailable503 />
+```
+
+#### With Custom Props
+
+```jsx
+<ServiceUnavailable503
+  bgcolor="#1F1935"
+  color="#FBF5E7"
+  title="Down for Maintenance"
+  message="We are upgrading the servers and will be back shortly."
+  homelink="/"
+  buttonmessage="Reload"
+  buttonbgcolor="#FBF5E7"
+  buttoncolor="#1F1935"
+  scaleonhover={true}
+/>
+```
+
 ### Props
 
 | Prop | Type | Default | Description |
@@ -98,6 +126,7 @@ import { Forbidden403 } from "@rohansm14/react-pages";
 | `message` | `string` | `"Sorry, the page you are looking for does not exist"` | Subtext below the title |
 | `messagesize` | `string` | `"1rem"` | Font size of the message |
 | `homelink` | `string` | `"/"` | URL the button navigates to |
+| — | — | — | The props above apply to `<LostPage404 />`, `<Forbidden403 />` and `<ServiceUnavailable503 />` alike |
 | `buttonmessage` | `string` | `"Go back Home"` | Label on the button |
 | `buttonbgcolor` | `string` | `"#000000"` | Background color of the button |
 | `buttoncolor` | `string` | `"#ffffff"` | Text color of the button |
