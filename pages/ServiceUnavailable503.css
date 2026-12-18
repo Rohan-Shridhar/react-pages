@@ -1,0 +1,54 @@
+.unavailable-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  font-family: arial;
+  text-align: center;
+}
+
+.unavailable-page button{
+  cursor: pointer;
+  padding: 1rem;
+  border-radius: 10px;
+}
+
+.unavailable-page i{
+  font-size: 5rem;
+}
+
+.unavailable-page h1 {
+  color: #BE8B2D;
+}
+
+.unavailable-page-animation{
+    min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+.unavailable-page-animation h1 {
+  color: #BE8B2D;
+}
+
+.unavailable-page-animation h1:hover {
+  transform: translateY(-20px) scale(1.25);
+  transition: transform 0.5s ease;
+}
+
+.unavailable-page-animation button{
+  cursor: pointer;
+  padding: 1rem;
+  border-radius: 10px;
+}
+
+.unavailable-page-animation i{
+  font-size: 5rem;
+}
